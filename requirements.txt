@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pymongo
+scikit-learn
+sentence-transformers
+pydantic[email]
+python-dotenv
+pandas
+numpy
+bcrypt
+passlib
